@@ -10,6 +10,7 @@ import AquaMindPrivacyPage from '../pages/AquaMindPrivacyPage.vue'
 import WorkDayPrivacyPage from '../pages/WorkDayPrivacyPage.vue'
 import MuvikPrivacyPage from '../pages/MuvikPrivacyPage.vue'
 import AppLegalPage from '../pages/AppLegalPage.vue'
+import GiftFlowPrivacyPage from '../pages/GiftFlowPrivacyPage.vue'
 
 const routes = [
   {
@@ -58,6 +59,7 @@ const routes = [
   { path: '/privacy/policy-:slug', component: AppLegalPage, props: (r) => ({ type: 'privacy', slug: r.params.slug }), name: 'app-privacy' },
   { path: '/terms/:slug', component: AppLegalPage, props: (r) => ({ type: 'terms', slug: r.params.slug }), name: 'app-terms' },
   { path: '/support/:slug', component: AppLegalPage, props: (r) => ({ type: 'support', slug: r.params.slug }), name: 'app-support' },
+  { path: '/privacy/policy-giftflow', component: GiftFlowPrivacyPage, name: 'giftflow-privacy' },
   { path: '/products', redirect: '/en/products' },
   { path: '/about', redirect: '/en/about' },
   { path: '/contact', redirect: '/en/contact' },

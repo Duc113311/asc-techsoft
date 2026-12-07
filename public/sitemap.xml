@@ -77,4 +77,18 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+
+  <!-- Muvik Privacy -->
+  <url>
+    <loc>https://asctechsoft.com/privacy/policy-muvik</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- GiftFlow AI Privacy -->
+  <url>
+    <loc>https://asctechsoft.com/privacy/policy-giftflow</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>
