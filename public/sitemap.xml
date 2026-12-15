@@ -85,9 +85,9 @@
     <priority>0.3</priority>
   </url>
 
-  <!-- GiftFlow AI Privacy -->
+  <!-- Gift Voice AI Privacy -->
   <url>
-    <loc>https://asctechsoft.com/privacy/policy-giftflow</loc>
+    <loc>https://asctechsoft.com/privacy/policy-giftvoiceai</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
