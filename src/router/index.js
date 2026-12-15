@@ -56,6 +56,7 @@ const routes = [
   { path: '/privacy/policy-aquamind', component: AquaMindPrivacyPage, name: 'aquamind-privacy' },
   { path: '/privacy/policy-workday', component: WorkDayPrivacyPage, name: 'workday-privacy' },
   { path: '/privacy/policy-muvik', component: MuvikPrivacyPage, name: 'muvik-privacy' },
+  { path: '/privacy/policy-giftflowai', component: GiftFlowPrivacyPage, name: 'giftflowai-privacy' },
   { path: '/privacy/policy-:slug', component: AppLegalPage, props: (r) => ({ type: 'privacy', slug: r.params.slug }), name: 'app-privacy' },
   { path: '/terms/:slug', component: AppLegalPage, props: (r) => ({ type: 'terms', slug: r.params.slug }), name: 'app-terms' },
   { path: '/support/:slug', component: AppLegalPage, props: (r) => ({ type: 'support', slug: r.params.slug }), name: 'app-support' },

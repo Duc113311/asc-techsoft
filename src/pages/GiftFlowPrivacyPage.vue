@@ -4,17 +4,17 @@
       <div class="pp-container pp-hero-inner">
         <div class="pp-hero-text">
           <span class="pp-eyebrow">Legal</span>
-          <h1>Privacy Policy<br /><span>GiftFlow AI</span></h1>
-          <p class="pp-updated">Last updated: December 7, 2026</p>
+          <h1>Privacy Policy<br /><span>Gift Voice</span></h1>
+          <p class="pp-updated">Last updated: December 15, 2026</p>
         </div>
-        <img class="pp-logo" src="/privacy/giftflow-logo.webp" alt="GiftFlow AI app icon" width="128" height="128" />
+        <img class="pp-logo" src="/privacy/giftflow-logo.webp" alt="Gift Voice app icon" width="128" height="128" />
       </div>
     </div>
 
     <div class="pp-body">
       <div class="pp-container pp-content">
 
-        <p>GiftFlow AI ("we", "our", or "the app") helps you record and manage gift money received at weddings and other events, using voice entry, envelope scanning, and manual entry. It is published by AscTechSoft. This Privacy Policy explains how information is accessed, collected, used, and handled when you use GiftFlow AI.</p>
+        <p>Gift Voice ("we", "our", or "the app") helps you record and manage gift money received at weddings and other events, using voice entry, envelope scanning, and manual entry. It is published by AscTechSoft. This Privacy Policy explains how information is accessed, collected, used, and handled when you use Gift Voice.</p>
         <p>By using the app, you acknowledge the practices described in this Privacy Policy.</p>
 
         <h2>Summary</h2>
@@ -55,17 +55,17 @@
         <p>Your events, gift records, plan, and invitation data are sent to our server over an encrypted connection and are visible only to your account. You can choose to restore data from your account onto a device, which replaces the data currently stored on that device.</p>
 
         <h2>Voice Entry</h2>
-        <p>GiftFlow AI asks for the microphone permission only on the voice recording screen. Speech is converted to text using the speech recognition service provided by your Android device (which may be processed by Google). The audio itself is not sent to our server. The resulting text is sent to our server and to an AI provider to recognize guest names and amounts. The text of what you said may be stored with the corresponding gift record so you can review or correct it.</p>
+        <p>Gift Voice asks for the microphone permission only on the voice recording screen. Speech is converted to text using the speech recognition service provided by your Android device (which may be processed by Google). The audio itself is not sent to our server. The resulting text is sent to our server and to an AI provider to recognize guest names and amounts. The text of what you said may be stored with the corresponding gift record so you can review or correct it.</p>
 
         <h2>Envelope Scanning</h2>
         <p>When you scan an envelope, you take a photo with the camera or choose an image from your gallery. The photo is processed on your device (text recognition) and, if your plan includes AI scanning, is also sent to our server and an AI provider only to read the name of the giver. Photos are not stored by us beyond what is needed to process the request, and are not used to build advertising profiles.</p>
 
         <h2>Third-Party Services</h2>
-        <p>GiftFlow AI uses third-party services that may automatically collect certain device, application, diagnostic, or usage information:</p>
+        <p>Gift Voice uses third-party services that may automatically collect certain device, application, diagnostic, or usage information:</p>
         <div class="pp-card">
           <ul>
             <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services</a> (including Google Sign-In, Play Billing, and Play In-App Review)</li>
-            <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase App Check</a> (with Play Integrity) — checks that requests to our server come from the genuine GiftFlow AI app on a genuine device</li>
+            <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase App Check</a> (with Play Integrity) — checks that requests to our server come from the genuine Gift Voice app on a genuine device</li>
             <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Remote Config</a> — downloads app configuration values when the app starts</li>
             <li><a href="https://firebase.google.com/policies/analytics/" target="_blank" rel="noopener">Firebase Analytics</a> — aggregated app usage (for example which screens are opened) and device information used to understand and improve the app</li>
             <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob</a> and the Google User Messaging Platform — display advertising in the free and Basic plans and ask for your consent where required</li>
@@ -84,13 +84,13 @@
         <p>These providers process information under their own privacy policies. We do not send your full gift list, guest records, or backups to advertising or analytics services. Advertising is not shown in the Pro plan.</p>
 
         <h2>Plans and Payments</h2>
-        <p>GiftFlow AI offers a Free plan and paid subscription plans. Paid plans are purchased and billed through Google Play. We do not receive or store your payment card details. We use your subscription status to unlock the features of your plan and to apply the monthly limits for AI features.</p>
+        <p>Gift Voice offers a Free plan and paid subscription plans. Paid plans are purchased and billed through Google Play. We do not receive or store your payment card details. We use your subscription status to unlock the features of your plan and to apply the monthly limits for AI features.</p>
 
         <h2>Notifications and Widgets</h2>
-        <p>GiftFlow AI can show notifications such as reminders for events and invitations, and an ongoing summary notification. These are generated on your device. The app can also show home screen widgets with a summary of your active event, built from data stored on your device. You can disable notifications and remove widgets at any time in Android settings.</p>
+        <p>Gift Voice can show notifications such as reminders for events and invitations, and an ongoing summary notification. These are generated on your device. The app can also show home screen widgets with a summary of your active event, built from data stored on your device. You can disable notifications and remove widgets at any time in Android settings.</p>
 
         <h2>Permissions</h2>
-        <p>Depending on the features you use and your Android version, GiftFlow AI may request or use the following permissions:</p>
+        <p>Depending on the features you use and your Android version, Gift Voice may request or use the following permissions:</p>
         <ul>
           <li><strong>Microphone</strong> — only on the voice recording screen, to capture speech for voice entry</li>
           <li><strong>Camera</strong> — to photograph envelopes for scanning</li>
@@ -100,35 +100,36 @@
           <li><strong>Vibrate</strong> — for feedback when you record a gift</li>
           <li><strong>Internet / network state</strong> — to back up and restore your data, use AI features, display ads, and for the services listed above</li>
         </ul>
-        <p>The app requests permissions only when required for the corresponding user-facing functionality. You can review or revoke them at any time in Android Settings → Apps → GiftFlow AI → Permissions.</p>
+        <p>The app requests permissions only when required for the corresponding user-facing functionality. You can review or revoke them at any time in Android Settings → Apps → Gift Voice → Permissions.</p>
 
         <h2>Data Retention</h2>
         <div class="pp-card">
-          <h3>Data stored by GiftFlow AI</h3>
-          <p>Your records remain on your device until you delete them within the app, clear the app's storage, or uninstall the app. Records you delete in the app are marked deleted and removed from your backup. Backups remain on our server while your account is active.</p>
+          <h3>Data stored by Gift Voice</h3>
+          <p>Your records remain on your device until you delete them within the app, clear the app's storage, or uninstall the app. Records you delete in the app are marked deleted and removed from your backup. Backups remain on our server while your account is active, and are deleted when you delete your account in the app or when we process your deletion request by email.</p>
           <h3>Third-party data</h3>
           <p>Information processed by Firebase, Google Play Services, AdMob, or the AI provider is retained according to each provider's applicable retention settings and privacy policies.</p>
         </div>
 
         <h2>How to Delete Your Data</h2>
         <ul>
-          <li><strong>Delete data on your device:</strong> Android Settings → Apps → GiftFlow AI → Storage → Clear storage, or uninstall the app.</li>
+          <li><strong>Delete data on your device:</strong> Android Settings → Apps → Gift Voice → Storage → Clear storage, or uninstall the app.</li>
           <li><strong>Delete individual records:</strong> delete events or gifts inside the app.</li>
-          <li><strong>Delete your account and backed-up data on our server:</strong> email us at <a href="mailto:contact.support@asctechsoft.com">contact.support@asctechsoft.com</a> from the email address linked to your account (or tell us the Google account you signed in with) and we will delete it as required by applicable law.</li>
+          <li><strong>Delete your account and backed-up data on our server:</strong> open the app, go to Settings, and tap "Delete account". This permanently deletes your account, your events, gifts, plans, and invitations stored on our server, and clears the data on that device. The action cannot be undone.</li>
+          <li><strong>If you cannot access the app:</strong> email us at <a href="mailto:contact.support@asctechsoft.com">contact.support@asctechsoft.com</a> from the email address linked to your account (or tell us the Google account you signed in with) and we will delete your account and backed-up data as required by applicable law. Please allow up to 30 days to complete the request.</li>
           <li><strong>Reset your advertising identifier or opt out of ads personalization:</strong> Android Settings → Google → Ads.</li>
         </ul>
 
         <h2>Security</h2>
-        <p>We take reasonable administrative and technical measures to protect information associated with the use of GiftFlow AI, including encrypted connections, per-account access controls, and verification of requests with Firebase App Check. Guest names and amounts can be sensitive, so protecting them also depends on the security of your device. No electronic storage system or method of data transmission can be guaranteed to be completely secure.</p>
+        <p>We take reasonable administrative and technical measures to protect information associated with the use of Gift Voice, including encrypted connections, per-account access controls, and verification of requests with Firebase App Check. Guest names and amounts can be sensitive, so protecting them also depends on the security of your device. No electronic storage system or method of data transmission can be guaranteed to be completely secure.</p>
 
         <h2>Your Rights</h2>
         <p>Depending on where you live, you may have rights to access, correct, delete, or restrict the processing of your personal information, or to object to it. You can exercise many of these rights directly in the app or in Android settings as described above. For anything else, contact us using the details below and we will respond as required by applicable law.</p>
 
         <h2>Children's Privacy</h2>
-        <p>GiftFlow AI is not directed toward children under the minimum age required to independently consent to data processing in their jurisdiction. We do not knowingly collect personal information from children in violation of applicable law. If you believe a child has provided personal information improperly, please contact us so that appropriate action can be taken.</p>
+        <p>Gift Voice is not directed toward children under the minimum age required to independently consent to data processing in their jurisdiction. We do not knowingly collect personal information from children in violation of applicable law. If you believe a child has provided personal information improperly, please contact us so that appropriate action can be taken.</p>
 
         <h2>Links to Other Websites</h2>
-        <p>GiftFlow AI may contain links to third-party websites or services, such as the Google Play Store or this website. We do not operate these external services and are not responsible for their content or privacy practices. We recommend reviewing the privacy policies of any third-party website or service you visit.</p>
+        <p>Gift Voice may contain links to third-party websites or services, such as the Google Play Store or this website. We do not operate these external services and are not responsible for their content or privacy practices. We recommend reviewing the privacy policies of any third-party website or service you visit.</p>
 
         <h2>Changes to This Privacy Policy</h2>
         <p>We may update this Privacy Policy from time to time to reflect changes in the app, applicable laws, or third-party services. Any updated version will be posted on this page with a revised Last updated date. Changes become effective when the updated Privacy Policy is published unless otherwise required by applicable law.</p>
