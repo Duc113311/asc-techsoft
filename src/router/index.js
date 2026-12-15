@@ -11,6 +11,7 @@ import WorkDayPrivacyPage from '../pages/WorkDayPrivacyPage.vue'
 import MuvikPrivacyPage from '../pages/MuvikPrivacyPage.vue'
 import AppLegalPage from '../pages/AppLegalPage.vue'
 import GiftFlowPrivacyPage from '../pages/GiftFlowPrivacyPage.vue'
+import GiftVoiceDeleteAccountPage from '../pages/GiftVoiceDeleteAccountPage.vue'
 
 const routes = [
   {
@@ -57,6 +58,7 @@ const routes = [
   { path: '/privacy/policy-workday', component: WorkDayPrivacyPage, name: 'workday-privacy' },
   { path: '/privacy/policy-muvik', component: MuvikPrivacyPage, name: 'muvik-privacy' },
   { path: '/privacy/policy-giftvoiceai', component: GiftFlowPrivacyPage, name: 'giftvoiceai-privacy' },
+  { path: '/delete-account/giftvoice', component: GiftVoiceDeleteAccountPage, name: 'giftvoice-delete-account' },
   { path: '/privacy/policy-giftflowai', redirect: '/privacy/policy-giftvoiceai' },
   { path: '/privacy/policy-:slug', component: AppLegalPage, props: (r) => ({ type: 'privacy', slug: r.params.slug }), name: 'app-privacy' },
   { path: '/terms/:slug', component: AppLegalPage, props: (r) => ({ type: 'terms', slug: r.params.slug }), name: 'app-terms' },
