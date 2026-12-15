@@ -5,7 +5,7 @@
         <div class="pp-hero-text">
           <span class="pp-eyebrow">Legal</span>
           <h1>Privacy Policy<br /><span>Muvik</span></h1>
-          <p class="pp-updated">Last updated: October 27, 2026</p>
+          <p class="pp-updated">Last updated: December 15, 2026</p>
         </div>
         <img class="pp-logo" src="/privacy/muvik-logo.webp" alt="Muvik app icon" width="128" height="128" />
       </div>
@@ -29,7 +29,7 @@
           </div>
           <div class="pp-point">
             <span class="pp-dot"></span>
-            <div><strong>No ads, no sale of data</strong><p>Muvik does not show advertising and we do not sell your personal information.</p></div>
+            <div><strong>Ads, but no sale of data</strong><p>Muvik shows ads served by Google AdMob, and we do not sell your personal information. Your music and library are never used for ads.</p></div>
           </div>
           <div class="pp-point">
             <span class="pp-dot"></span>
@@ -68,20 +68,38 @@
             <li><a href="https://firebase.google.com/policies/analytics/" target="_blank" rel="noopener">Firebase Analytics</a> — aggregated app usage (for example which screens are opened) and device information used to understand and improve the app</li>
             <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Remote Config</a> — downloads app configuration values from our Firebase project when the app starts</li>
             <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase App Check</a> (with Play Integrity) — checks that requests to our Firebase project come from the genuine Muvik app on a genuine device</li>
-            <li>Google Mobile Ads SDK and User Messaging Platform — included in the app; Muvik does not display ads</li>
+            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google Mobile Ads (AdMob)</a> and Google's User Messaging Platform — used to show ads and to ask for ad consent where required</li>
           </ul>
           <h3>These services may process information such as:</h3>
           <ul>
-            <li>Device identifiers, such as an app instance ID (Muvik does not use the advertising identifier)</li>
+            <li>Device identifiers, such as an app instance ID and the advertising identifier</li>
             <li>Device model, operating system version, language, and approximate region</li>
             <li>Application version and configuration</li>
             <li>A device and app integrity result from Google Play Integrity, used only to verify that the app is genuine</li>
             <li>Crash logs, stack traces, and diagnostic information</li>
             <li>General app usage events</li>
-            <li>IP address, used by these services to deliver their functionality and to estimate a general region</li>
+            <li>IP address, used by these services to deliver their functionality and to estimate a general region (including to apply advertising consent requirements)</li>
+            <li>Ad interaction data, such as ads shown and clicked</li>
           </ul>
         </div>
         <p>These providers process information under their own privacy policies. We do not send the names of your songs, the content of your library, your playlists, or your listening history to these services.</p>
+
+        <h2>Advertising</h2>
+        <p>Muvik shows ads (banner, interstitial, and native formats) served through <strong>Google AdMob</strong>. AdMob and its advertising partners may collect and process your advertising identifier, IP address, device information, and ad interaction data to serve and measure ads, and — where you've consented — to personalize them. Ads are never based on the names or contents of your music files.</p>
+        <div class="pp-grid">
+          <div class="pp-point">
+            <span class="pp-dot"></span>
+            <div><strong>Consent (EEA, UK, Switzerland)</strong><p>If Muvik detects you're in a region covered by GDPR-style consent requirements, it shows Google's User Messaging Platform (UMP) consent form before ads are requested, letting you choose whether to allow personalized advertising.</p></div>
+          </div>
+          <div class="pp-point">
+            <span class="pp-dot"></span>
+            <div><strong>Managing ad personalization</strong><p>You can manage ads personalization for your device at Android Settings → Google → Ads, and reset your advertising identifier there at any time.</p></div>
+          </div>
+          <div class="pp-point">
+            <span class="pp-dot"></span>
+            <div><strong>Learn more</strong><p>See <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p></div>
+          </div>
+        </div>
 
         <h2>Feedback</h2>
         <p>The feedback form in Muvik opens your own email app with a message addressed to us. The text you write, the category you choose, the reply email address you optionally enter, and your Muvik version and Android version (added at the end of the message so we can reproduce a problem) are sent only if and when you press send in your email app, and are used only to respond to you. Muvik itself does not send the feedback over the internet.</p>
@@ -100,19 +118,19 @@
           <li><strong>Foreground service (special use)</strong> — to keep the persistent reminder notification visible</li>
           <li><strong>Run at startup</strong> — to restore reminders after the device restarts</li>
           <li><strong>Wake lock</strong> — to keep playback running while the screen is off</li>
-          <li><strong>Internet / network state</strong> — used by Firebase crash reporting, analytics, remote configuration, and app verification; music playback itself does not need the internet</li>
+          <li><strong>Internet / network state</strong> — used by Firebase crash reporting, analytics, remote configuration, app verification, and ads; music playback itself does not need the internet</li>
         </ul>
         <p>The app requests permissions only when required for the corresponding user-facing functionality. You can review or revoke them at any time in Android Settings → Apps → Muvik → Permissions.</p>
 
         <h2>Service Providers</h2>
-        <p>We may use third-party companies or services to analyze application performance and diagnose crashes. These service providers may process information only as necessary to provide their respective services and are subject to their own privacy policies and legal obligations. We do not sell your personal information and we do not share it for third-party advertising.</p>
+        <p>We may use third-party companies or services to analyze application performance, diagnose crashes, and show ads. These service providers may process information only as necessary to provide their respective services and are subject to their own privacy policies and legal obligations. We do not sell your personal information. Advertising partners such as Google AdMob process the information described in the Advertising section above.</p>
 
         <h2>Data Retention</h2>
         <div class="pp-card">
           <h3>Data stored by Muvik</h3>
           <p>Your library index, playlists, favorites, statistics, and settings remain on your device until you delete them within the app, clear the app's storage, or uninstall the app.</p>
           <h3>Third-party data</h3>
-          <p>Information processed by Firebase or Google Play Services is retained according to each provider's applicable retention settings and privacy policies.</p>
+          <p>Information processed by Firebase, Google AdMob, or Google Play Services is retained according to each provider's applicable retention settings and privacy policies.</p>
         </div>
 
         <h2>How to Delete Your Data</h2>
